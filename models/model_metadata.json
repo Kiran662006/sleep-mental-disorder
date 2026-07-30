@@ -1,0 +1,70 @@
+{
+  "best_model_name": "LightGBM",
+  "feature_names": [
+    "Age",
+    "Sleep Duration",
+    "Quality of Sleep",
+    "Physical Activity Level",
+    "Stress Level",
+    "Heart Rate",
+    "Daily Steps",
+    "Systolic BP",
+    "Diastolic BP",
+    "BMI",
+    "Sleep Quality Index",
+    "Health Risk Score",
+    "Gender_encoded",
+    "Occupation_encoded",
+    "BMI Category_encoded",
+    "Blood Pressure Category_encoded"
+  ],
+  "class_names": [
+    "Insomnia",
+    "None",
+    "Sleep Apnea"
+  ],
+  "n_features": 16,
+  "n_classes": 3,
+  "performance": {
+    "Logistic Regression": {
+      "accuracy": 0.55,
+      "f1_score": 0.5543937708565073,
+      "roc_auc": 0.7392919580419581
+    },
+    "Decision Tree": {
+      "accuracy": 0.6,
+      "f1_score": 0.5942105263157895,
+      "roc_auc": 0.6679414335664335
+    },
+    "Random Forest": {
+      "accuracy": 0.725,
+      "f1_score": 0.7263793103448275,
+      "roc_auc": 0.8303758741258742
+    },
+    "SVM": {
+      "accuracy": 0.45,
+      "f1_score": 0.2793103448275862,
+      "roc_auc": 0.3816706730769231
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.75,
+      "f1_score": 0.7495238095238095,
+      "roc_auc": 0.8286822552447551
+    },
+    "LightGBM": {
+      "accuracy": 0.825,
+      "f1_score": 0.8241325536062378,
+      "roc_auc": 0.8367624562937064
+    },
+    "CatBoost": {
+      "accuracy": 0.725,
+      "f1_score": 0.7255299539170507,
+      "roc_auc": 0.8236614947552449
+    },
+    "MLP": {
+      "accuracy": 0.35,
+      "f1_score": 0.18148148148148147,
+      "roc_auc": 0.48802993881118883
+    }
+  }
+}
